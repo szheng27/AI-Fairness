@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_disparate",
+  "source_file": "regression.sas",
+  "source_blob_sha": "938f41fba1fa6c90b8c89c0e549979aa4707a849",
+  "source_commit": "15ce1c824a929057d8ab4cd26a1de022fe41e3da",
+  "notes": "The 'disparate' fairness-repair dataset and its PROC REG (accuracy ~ repair_level) call, extracted verbatim from regression.sas's single monolithic script (which defines 8 datasets back-to-back and could not complete within the API's 30s anonymous-tier limit as one run). Data and PROC REG logic are unmodified from upstream; only options obs=100 was added via autoexec.sas."
+}

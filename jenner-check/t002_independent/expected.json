@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-08-20T09:39:32.943244Z",
+  "_captured_run_id": "r_60912a56857345eaa233dd6afd5a1c95",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA independent",
+    "NOTE: Read 100 rows from DATALINES.",
+    "NOTE: Wrote independent (100 rows, 2 columns).",
+    "NOTE: PROC REG data=independent"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
