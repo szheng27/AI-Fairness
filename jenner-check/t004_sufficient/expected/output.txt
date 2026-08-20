@@ -1,0 +1,21 @@
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                              Dependent Variable: accuracy                                              
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1         0.00039      0.00039     31.70    <.0001
+Error                  98         0.00121      0.00001                    
+Corrected Total        99         0.00160                                 
+
+Root MSE           0.00352    R-Square            0.2444
+Dependent Mean       0.95380    Adj R-Sq            0.2367
+Coeff Var          0.36859
+
+                                               Parameter Estimates                                                
+
+Variable            DF  Estimate  Standard Error   t Value  Pr > |t|  95% Confidence Limits  95% Confidence Limits
+------------  --------  --------  --------------  --------  --------  ---------------------  ---------------------
+Intercept            1   0.95697         0.00066   1442.66    <.0001                0.95565                0.95828
+repair_level         1  -0.00701         0.00125     -5.63    <.0001               -0.00948               -0.00454
+
